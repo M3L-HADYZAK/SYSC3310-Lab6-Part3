@@ -1,0 +1,293 @@
+hadyn@Hady-Legion5:/mnt/c/Users/hadyn/Downloads/cadmium_v2_rt_msp432-dev-rt/cadmium_v2_rt_msp432-dev-rt/example/rt_msp432/Lab6_Blinky$ make clean
+rm -f *.o
+rm -f *.csv
+rm -f Blinky
+hadyn@Hady-Legion5:/mnt/c/Users/hadyn/Downloads/cadmium_v2_rt_msp432-dev-rt/cadmium_v2_rt_msp432-dev-rt/example/rt_msp432/Lab6_Blinky$ make all
+g++ -g -c -std=c++17 -I ../../../include/cadmium/ -I DEVS_Models main.cpp -o main.o
+g++ -g -o Blinky main.o 
+hadyn@Hady-Legion5:/mnt/c/Users/hadyn/Downloads/cadmium_v2_rt_msp432-dev-rt/cadmium_v2_rt_msp432-dev-rt/example/rt_msp432/Lab6_Blinky$ ./Blinky 
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+running external transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+running external transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+running external transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+running external transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+running external transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+running external transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+running external transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
+output function running
+running internal transition, state = false
+output function running
+running internal transition, state = true
