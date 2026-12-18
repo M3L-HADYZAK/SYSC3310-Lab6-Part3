@@ -1,0 +1,32 @@
+sep=;
+time;model_id;model_name;port_name;data
+0;1;textInput;;1
+0;2;odu;;{phase: passive, sigma: inf}
+1;1;textInput;out;0
+1;1;textInput;;4
+1;2;odu;;{phase: acquire_lock, sigma: 1}
+2;2;odu;signal_out;1
+2;2;odu;;{phase: tx_rx, sigma: inf}
+5;1;textInput;out;1
+5;1;textInput;;3
+5;2;odu;;{phase: release_lock, sigma: 0.5}
+5.5;2;odu;signal_out;0
+5.5;2;odu;;{phase: passive, sigma: inf}
+8;1;textInput;out;0
+8;1;textInput;;0.5
+8;2;odu;;{phase: acquire_lock, sigma: 1}
+8.5;1;textInput;out;1
+8.5;1;textInput;;3.5
+8.5;2;odu;;{phase: acquire_lock, sigma: 0.5}
+9;2;odu;signal_out;1
+9;2;odu;;{phase: tx_rx, sigma: inf}
+12;1;textInput;out;0
+12;1;textInput;;1
+12;2;odu;;{phase: tx_rx, sigma: inf}
+13;1;textInput;out;1
+13;1;textInput;;inf
+13;2;odu;;{phase: release_lock, sigma: 0.5}
+13.5;2;odu;signal_out;0
+13.5;2;odu;;{phase: passive, sigma: inf}
+13.5;1;textInput;;inf
+13.5;2;odu;;{phase: passive, sigma: inf}
